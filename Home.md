@@ -3,9 +3,11 @@
 Win32 SNES emulator skeleton in C++17 with no external dependencies: only the
 Windows API and OpenGL 1.1.
 
-**Current release: 0.2.0 "Cartridge"** — loads ROM images (also from `.zip`),
-ten savestate slots per game, audio and joypad settings in `simple_snes.ini`,
-US English interface and a Super Famicom icon in both executables.
+**Current release: 0.3.0 "Bus and CPU"** — the 65816 core and the address bus
+are in: loading a ROM executes its code and the window shows a live CPU status
+panel. Cartridge loading (also from `.zip`), ten savestate slots per game, audio
+and joypad settings in `simple_snes.ini`, US English interface and a Super
+Famicom icon in both executables.
 
 ## Status at a glance
 
@@ -17,7 +19,7 @@ US English interface and a Super Famicom icon in both executables.
 | Video | Working: GDI and OpenGL 1.1 backends, hot-swappable. |
 | Audio | Settings only: nothing is generated or played yet. |
 | Input | Rebinding works, but the keys are not read by the emulation loop yet. |
-| Machine | No CPU, PPU or APU: the picture is a test pattern. |
+| Machine | 65816 and bus working; no PPU or APU, so the picture is a CPU status screen. |
 
 ## Links
 
